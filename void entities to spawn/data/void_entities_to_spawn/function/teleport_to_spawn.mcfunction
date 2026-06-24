@@ -1,1 +1,0 @@
-execute in overworld run tp 0 0 0

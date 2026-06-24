@@ -1,1 +1,0 @@
-execute in the_end as @e[distance=0..] at @s if entity @s[nbt=!{Item:{id:"minecraft:ender_pearl"}}, type=!minecraft:enderman, type=!minecraft:wither_skull, y=-70,dy=10] run execute in minecraft:overworld run function void_entities_to_spawn:teleport_to_spawn
